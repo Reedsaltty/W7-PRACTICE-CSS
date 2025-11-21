@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <form class="form">
+      <div class="title">Create Account</div>
+
+      <div class="account-form">
+        <div class="name">
+          <div class="firstname">
+            <div class="letters">Firstname*</div>
+            <input type="text" placeholder="enter your first name " required />
+          </div>
+          <div class="lastname">
+            <div class="letters">Lastname</div>
+            <input type="text" placeholder="enter your last name" />
+          </div>
+        </div>
+
+        <div class="email">
+          <div class="letters">Email</div>
+          <input type="email" required placeholder="fake@email.com" />
+        </div>
+
+        <div class="password">
+          <div class="first-password">
+            <div class="letters">Password</div>
+            <input type="password" required placeholder="password@123" />
+          </div>
+          <div class="second-password">
+            <div class="letters">Confirmations Password</div>
+            <input type="password" required placeholder="password@123" />
+          </div>
+        </div>
+
+        <div class="person">
+          <div class="gender">
+            <div class="letters">Gender</div>
+            <input type="radio" />Male <input type="radio" />Female
+          </div>
+          <div class="hobbies">
+            <div class="letters">hobbies</div>
+            <input type="checkbox" />Music <input type="checkbox" />Sports
+            <input type="checkbox" />Travel
+          </div>
+        </div>
+
+        <div class="earning">
+          <div class="income">
+            <div class="letters">Source of income</div>
+            <select>
+              <option>Employed</option>
+              <option>Unemplyed</option>
+              <option>Students</option>
+            </select>
+          </div>
+          <div class="amount">
+            <div class="letters">income</div>
+            <input type="range" min="0" max="10000" value="0" />
+            <span>100K</span>
+          </div>
+        </div>
+
+        <div class="fileAndAge">
+          <div class="file">
+            <div class="letters">Upload profile picture</div>
+            <input type="file">
+          </div>
+          <div class="age">
+            <div class="letters">Age</div>
+            <input type="text">
+          </div>  
+        </div>
+
+        <div class="bio">
+          <div class="letters">Bio</div>
+          <textarea></textarea>
+        </div>
+      </div>
+      <div class="submit">
+        <input type="submit" value="Create">
+      </div>
+      
+    </form>
+  </body>
+</html>
